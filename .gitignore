@@ -8,6 +8,7 @@ npm-debug.log*
 # Editor and OS files
 .vscode/
 .idea/
+.workbuddy/
 .DS_Store
 Thumbs.db
 desktop.ini
