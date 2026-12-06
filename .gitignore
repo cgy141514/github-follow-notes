@@ -13,10 +13,10 @@ Thumbs.db
 desktop.ini
 
 # Local exports / backups may contain personal notes
-github-notes.csv
-github-notes.json
-github-notes.html
-github-notes-backup.json
+github-follow-notes.csv
+github-follow-notes.json
+github-follow-notes.html
+github-follow-notes-backup.json
 
 # Temporary files
 *.tmp

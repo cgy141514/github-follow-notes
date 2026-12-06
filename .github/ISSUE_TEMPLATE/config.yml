@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: 安全问题
-    url: https://github.com/cgy141514/github-notes/security/advisories/new
+    url: https://github.com/cgy141514/github-follow-notes/security/advisories/new
     about: 请勿公开报告安全漏洞，使用 GitHub Security Advisories 私下联系。
   - name: 使用问题与讨论
-    url: https://github.com/cgy141514/github-notes/discussions
+    url: https://github.com/cgy141514/github-follow-notes/discussions
     about: 安装、配置或一般使用问题可以先在 Discussions 中讨论。

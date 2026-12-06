@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         GitHub 备注
-// @namespace    https://github.com/notes-tool
+// @namespace    https://github.com/cgy141514/github-follow-notes
 // @version      1.0.0
 // @description  给 GitHub 上关注的人加备注。支持面板管理、同步关注列表，以及在个人主页、悬浮卡片和 Issue/PR/讨论区快速改备注。
-// @author       WorkBuddy
+// @author       cgy141514
 // @match        https://github.com/*
 // @connect      api.github.com
 // @grant        GM_setValue
@@ -279,7 +279,7 @@
         headers: {
           'Authorization': 'Bearer ' + token,
           'Accept': 'application/vnd.github+json',
-          'User-Agent': 'github-notes-userscript'
+          'User-Agent': 'github-follow-notes-userscript'
         },
         timeout: 20000,
         onload: function (res) {
@@ -1806,11 +1806,11 @@
         return /[",\r\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c;
       }).join(',');
     }).join('\r\n');
-    downloadText('github-notes.csv', csv, 'text/csv;charset=utf-8');
+    downloadText('github-follow-notes.csv', csv, 'text/csv;charset=utf-8');
     toast('CSV 已导出', 'success');
   }
   function exportJSON() {
-    downloadText('github-notes.json', JSON.stringify(getVisibleData(), null, 2), 'application/json');
+    downloadText('github-follow-notes.json', JSON.stringify(getVisibleData(), null, 2), 'application/json');
     toast('JSON 已导出', 'success');
   }
   function exportHTML() {
@@ -1826,14 +1826,14 @@
       'th{background:#f6f8fa;}tr:nth-child(even){background:#fafbfc;}</style></head><body>' +
       '<h1>GitHub 关注用户备注备份</h1><p>导出时间：' + new Date().toLocaleString('zh-CN') + '（不含任何 Token）</p>' +
       '<table><thead><tr><th>用户名</th><th>备注</th><th>状态</th></tr></thead><tbody>' + rows + '</tbody></table></body></html>';
-    downloadText('github-notes.html', html, 'text/html;charset=utf-8');
+    downloadText('github-follow-notes.html', html, 'text/html;charset=utf-8');
     toast('HTML 已导出', 'success');
   }
 
   /* ---------- 备份导出 / 导入（失败不覆盖） ---------- */
   function backupExport() {
-    const payload = { __type: 'github-notes-backup', version: 1, exportedAt: new Date().toISOString(), data: getVisibleData() };
-    downloadText('github-notes-backup.json', JSON.stringify(payload, null, 2), 'application/json');
+    const payload = { __type: 'github-follow-notes-backup', version: 1, exportedAt: new Date().toISOString(), data: getVisibleData() };
+    downloadText('github-follow-notes-backup.json', JSON.stringify(payload, null, 2), 'application/json');
     toast('备份已导出', 'success');
   }
   function importBackup() {
@@ -1847,7 +1847,8 @@
         try {
           const obj = JSON.parse(String(reader.result || ''));
           let imported;
-          if (obj && obj.__type === 'github-notes-backup' && obj.data && typeof obj.data === 'object') imported = obj.data;
+          // 兼容旧版本导出的备份（__type 为 github-notes-backup）
+          if (obj && (obj.__type === 'github-follow-notes-backup' || obj.__type === 'github-notes-backup') && obj.data && typeof obj.data === 'object') imported = obj.data;
           else if (obj && typeof obj === 'object' && !Array.isArray(obj)) imported = obj;
           else throw new Error('格式错误');
           const data = getData(); let n = 0;

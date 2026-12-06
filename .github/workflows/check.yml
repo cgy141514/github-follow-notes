@@ -21,4 +21,4 @@ jobs:
           node-version: 20
 
       - name: Check userscript syntax
-        run: node --check github-notes.user.js
+        run: node --check github-follow-notes.user.js

@@ -12,7 +12,7 @@
 ## 提交 Pull Request
 
 1. Fork 仓库并从 `main` 创建分支，例如 `fix/hovercard-scroll`。
-2. 只修改 `github-notes.user.js` 及必要的文档；项目没有构建步骤。
+2. 只修改 `github-follow-notes.user.js` 及必要的文档；项目没有构建步骤。
 3. 保持现有代码风格：两空格缩进、单引号、分号、ES5 为主的写法，新增逻辑需兼容旧版脚本管理器。
 4. 修改脚本时：
    - 更新 UserScript 元数据中的 `@version`；
@@ -20,7 +20,7 @@
 5. 本地运行语法检查：
 
    ```bash
-   node --check github-notes.user.js
+   node --check github-follow-notes.user.js
    ```
 
 6. 在至少一种脚本管理器里手动验证受影响的流程（同步、备注编辑、导入导出、面板交互）。
