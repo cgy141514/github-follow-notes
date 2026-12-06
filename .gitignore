@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local exports / backups may contain personal notes
+github-notes.csv
+github-notes.json
+github-notes.html
+github-notes-backup.json
+
+# Temporary files
+*.tmp
+*.swp

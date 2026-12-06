@@ -1,0 +1,74 @@
+name: Bug 报告
+description: 报告脚本无法工作、显示异常或数据问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿粘贴 GitHub Token、Cookie 或其他凭据。截图前请确认不含个人信息。
+  - type: input
+    id: version
+    attributes:
+      label: 脚本版本
+      description: 见脚本顶部的 @version 或脚本管理器中的版本号
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: manager
+    attributes:
+      label: 脚本管理器
+      placeholder: "Tampermonkey 5.x / Violentmonkey 2.x / ScriptCat x.x / Greasemonkey 4.x"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器及版本
+      placeholder: "Chrome 131 / Edge 131 / Firefox 133"
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: 出现问题的页面
+      options:
+        - 用户个人主页
+        - 用户悬浮卡片
+        - 管理面板
+        - 关注 / 粉丝列表
+        - 其他 GitHub 页面
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 尽量给出最小、稳定的复现路径
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 看到 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 可附截图或控制台报错（请先移除敏感信息）
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他信息
+      description: 是否安装了其他 GitHub 相关脚本、是否开启置顶、是否配置了 Token 等
+    validations:
+      required: false
