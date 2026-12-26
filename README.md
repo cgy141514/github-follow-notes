@@ -1,7 +1,7 @@
 # GitHub 备注
 
-[![version](https://img.shields.io/badge/version-1.0.0-0969da)](https://github.com/cgy141514/github-follow-notes)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![version](https://img.shields.io/badge/version-1.0.1-0969da)](https://github.com/cgy141514/github-follow-notes)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![userscript](https://img.shields.io/badge/userscript-Tampermonkey%20%7C%20Violentmonkey%20%7C%20ScriptCat-orange)](https://github.com/cgy141514/github-follow-notes)
 [![安装](https://img.shields.io/badge/点击安装-github--follow--notes.user.js-0969da?logo=javascript)](https://raw.githubusercontent.com/cgy141514/github-follow-notes/main/github-follow-notes.user.js)
 
