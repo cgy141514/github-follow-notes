@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GitHub 备注
 // @namespace    https://github.com/cgy141514/github-follow-notes
-// @version      1.0.0
+// @version      1.0.1
 // @description  给 GitHub 上关注的人加备注。支持面板管理、同步关注列表，以及在个人主页、悬浮卡片和 Issue/PR/讨论区快速改备注。
 // @author       cgy141514
 // @match        https://github.com/*
@@ -17,8 +17,10 @@
 // @grant        GM.xmlHttpRequest
 // @grant        GM.registerMenuCommand
 // @run-at       document-idle
-// @license      MIT
+// @license      LicenseRef-MITNC-1.1 (MIT + No Capture License, see LICENSE)
 // ==/UserScript==
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 
 /*
  * ============================================================

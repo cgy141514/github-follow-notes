@@ -133,4 +133,6 @@ node --check github-follow-notes.user.js
 
 ## 许可证
 
-[MIT](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) [MITNC-1.1](LICENSE)
+
+本项目采用 MIT + No Capture License（MITNC-1.1，© 2026 cgy141514）。`NC` 指 No Capture，不是非商用许可；对非排除方仍可自由商用、修改与分发。该许可为源码可得（source-available）许可，非 OSI 开源许可，GitHub 显示为 `Other`。完整条款见 [LICENSE](LICENSE) 与 [上游说明](https://github.com/the-shop/mitnc/tree/v1.1)。
